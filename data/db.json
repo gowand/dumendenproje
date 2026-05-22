@@ -1,0 +1,3049 @@
+{
+  "users": [
+    {
+      "id": "u-admin",
+      "role": "SUPER_ADMIN",
+      "name": "Sistem Admini",
+      "email": "admin@ktb.gov.tr",
+      "password": "$2a$10$aeffN0DNLkNtroiDCz65SuiNghp0iyYPtqjOyi2iB1eMfu3JDZnhu",
+      "tc": "00000000000",
+      "points": 0,
+      "level": 1,
+      "libraryId": null
+    },
+    {
+      "id": "u-il",
+      "role": "IL_ADMIN",
+      "name": "Adıyaman İl Admini",
+      "email": "iladmin@ktb.gov.tr",
+      "password": "$2a$10$aeffN0DNLkNtroiDCz65SuiNghp0iyYPtqjOyi2iB1eMfu3JDZnhu",
+      "tc": "11111111111",
+      "points": 0,
+      "level": 1,
+      "libraryId": null,
+      "city": "Adıyaman"
+    },
+    {
+      "id": "u-gerger",
+      "role": "LIBRARY_ADMIN",
+      "name": "Gerger Kütüphane Admini",
+      "email": "gerger@ktb.gov.tr",
+      "password": "$2a$10$aeffN0DNLkNtroiDCz65SuiNghp0iyYPtqjOyi2iB1eMfu3JDZnhu",
+      "tc": "22000000000",
+      "points": 0,
+      "level": 1,
+      "libraryId": "lib-gerger"
+    },
+    {
+      "id": "u-sincik",
+      "role": "LIBRARY_ADMIN",
+      "name": "Sincik Kütüphane Admini",
+      "email": "sincik@ktb.gov.tr",
+      "password": "$2a$10$aeffN0DNLkNtroiDCz65SuiNghp0iyYPtqjOyi2iB1eMfu3JDZnhu",
+      "tc": "22000000001",
+      "points": 0,
+      "level": 1,
+      "libraryId": "lib-sincik"
+    },
+    {
+      "id": "u-kahta",
+      "role": "LIBRARY_ADMIN",
+      "name": "Kahta Kütüphane Admini",
+      "email": "kahta@ktb.gov.tr",
+      "password": "$2a$10$aeffN0DNLkNtroiDCz65SuiNghp0iyYPtqjOyi2iB1eMfu3JDZnhu",
+      "tc": "22000000002",
+      "points": 0,
+      "level": 1,
+      "libraryId": "lib-kahta"
+    },
+    {
+      "id": "u-samsat",
+      "role": "LIBRARY_ADMIN",
+      "name": "Samsat Kütüphane Admini",
+      "email": "samsat@ktb.gov.tr",
+      "password": "$2a$10$aeffN0DNLkNtroiDCz65SuiNghp0iyYPtqjOyi2iB1eMfu3JDZnhu",
+      "tc": "22000000003",
+      "points": 0,
+      "level": 1,
+      "libraryId": "lib-samsat"
+    },
+    {
+      "id": "u-celikhan",
+      "role": "LIBRARY_ADMIN",
+      "name": "Çelikhan Kütüphane Admini",
+      "email": "celikhan@ktb.gov.tr",
+      "password": "$2a$10$aeffN0DNLkNtroiDCz65SuiNghp0iyYPtqjOyi2iB1eMfu3JDZnhu",
+      "tc": "22000000004",
+      "points": 0,
+      "level": 1,
+      "libraryId": "lib-celikhan"
+    },
+    {
+      "id": "u-zeynep",
+      "role": "USER",
+      "name": "Zeynep Çokokur",
+      "email": "zeynep@example.com",
+      "password": "$2a$10$aeffN0DNLkNtroiDCz65SuiNghp0iyYPtqjOyi2iB1eMfu3JDZnhu",
+      "tc": "12345678901",
+      "points": 8625,
+      "level": 12,
+      "libraryId": null
+    },
+    {
+      "id": "u-ali",
+      "role": "USER",
+      "name": "Ali Yeniüye",
+      "email": "ali@example.com",
+      "password": "$2a$10$aeffN0DNLkNtroiDCz65SuiNghp0iyYPtqjOyi2iB1eMfu3JDZnhu",
+      "tc": "23456789012",
+      "points": 90,
+      "level": 1,
+      "libraryId": null
+    },
+    {
+      "id": "u-mehmet",
+      "role": "USER",
+      "name": "Mehmet Ortaokur",
+      "email": "mehmet@example.com",
+      "password": "$2a$10$aeffN0DNLkNtroiDCz65SuiNghp0iyYPtqjOyi2iB1eMfu3JDZnhu",
+      "tc": "34567890123",
+      "points": 2610,
+      "level": 12,
+      "libraryId": null
+    }
+  ],
+  "libraries": [
+    {
+      "id": "lib-gerger",
+      "slug": "gerger",
+      "name": "Adıyaman Gerger İlçe Halk Kütüphanesi",
+      "city": "Adıyaman",
+      "district": "Gerger",
+      "about": "Kral Samos ve Kımıl Dağı efsane kartlarının merkezi.",
+      "banner": "Gerger’in tarih ve dağ ruhu koleksiyonu"
+    },
+    {
+      "id": "lib-sincik",
+      "slug": "sincik",
+      "name": "Adıyaman Sincik İlçe Halk Kütüphanesi",
+      "city": "Adıyaman",
+      "district": "Sincik",
+      "about": "Karakuş Tümülüsü ve Cendere Köprüsü kartlarıyla tarih koridoru.",
+      "banner": "Sincik’in antik geçitleri"
+    },
+    {
+      "id": "lib-kahta",
+      "slug": "kahta",
+      "name": "Adıyaman Kahta İlçe Halk Kütüphanesi",
+      "city": "Adıyaman",
+      "district": "Kahta",
+      "about": "Nemrut, Arsemia ve Kahta Kalesi koleksiyonunun merkezi.",
+      "banner": "Kommagene’nin kalbi"
+    },
+    {
+      "id": "lib-samsat",
+      "slug": "samsat",
+      "name": "Adıyaman Samsat İlçe Halk Kütüphanesi",
+      "city": "Adıyaman",
+      "district": "Samsat",
+      "about": "Eski Samsat Kalesi kartının koruyucusu.",
+      "banner": "Fırat kıyısında kadim kale"
+    },
+    {
+      "id": "lib-celikhan",
+      "slug": "celikhan",
+      "name": "Adıyaman Çelikhan İlçe Halk Kütüphanesi",
+      "city": "Adıyaman",
+      "district": "Çelikhan",
+      "about": "Yüzen Adalar kartı ile doğa ve su elementi.",
+      "banner": "Suyun üstündeki efsane"
+    }
+  ],
+  "books": [
+    {
+      "id": "b1",
+      "libraryId": "lib-kahta",
+      "title": "Nemrut ve Kommagene Tarihi",
+      "author": "Adıyaman Araştırmaları",
+      "category": "Tarih",
+      "point": 50,
+      "isSpecial": true,
+      "description": "Bu kitap özel/nadir kart şartlarında kullanılabilir."
+    },
+    {
+      "id": "b2",
+      "libraryId": "lib-kahta",
+      "title": "Arsemia Yazıtları",
+      "author": "Kültür Yayınları",
+      "category": "Tarih",
+      "point": 45,
+      "isSpecial": true,
+      "description": "Bu kitap özel/nadir kart şartlarında kullanılabilir."
+    },
+    {
+      "id": "b3",
+      "libraryId": "lib-kahta",
+      "title": "Kahta Kalesi Efsaneleri",
+      "author": "Yerel Tarih",
+      "category": "Tarih",
+      "point": 35,
+      "isSpecial": true,
+      "description": "Bu kitap özel/nadir kart şartlarında kullanılabilir."
+    },
+    {
+      "id": "b4",
+      "libraryId": "lib-gerger",
+      "title": "Kral Samos ve Gerger",
+      "author": "Kommagene Dizisi",
+      "category": "Tarih",
+      "point": 55,
+      "isSpecial": true,
+      "description": "Bu kitap özel/nadir kart şartlarında kullanılabilir."
+    },
+    {
+      "id": "b5",
+      "libraryId": "lib-gerger",
+      "title": "Kımıl Dağı Hikâyeleri",
+      "author": "Yerel Kültür",
+      "category": "Doğa",
+      "point": 40,
+      "isSpecial": true,
+      "description": "Bu kitap özel/nadir kart şartlarında kullanılabilir."
+    },
+    {
+      "id": "b6",
+      "libraryId": "lib-sincik",
+      "title": "Cendere Köprüsü",
+      "author": "Adıyaman Kültür",
+      "category": "Mimari",
+      "point": 45,
+      "isSpecial": true,
+      "description": "Bu kitap özel/nadir kart şartlarında kullanılabilir."
+    },
+    {
+      "id": "b7",
+      "libraryId": "lib-sincik",
+      "title": "Karakuş Tümülüsü",
+      "author": "Arkeoloji Notları",
+      "category": "Arkeoloji",
+      "point": 40,
+      "isSpecial": true,
+      "description": "Bu kitap özel/nadir kart şartlarında kullanılabilir."
+    },
+    {
+      "id": "b8",
+      "libraryId": "lib-samsat",
+      "title": "Eski Samsat Kalesi",
+      "author": "Fırat Tarihi",
+      "category": "Tarih",
+      "point": 45,
+      "isSpecial": true,
+      "description": "Bu kitap özel/nadir kart şartlarında kullanılabilir."
+    },
+    {
+      "id": "b9",
+      "libraryId": "lib-celikhan",
+      "title": "Yüzen Adalar",
+      "author": "Doğa Atlası",
+      "category": "Doğa",
+      "point": 35,
+      "isSpecial": true,
+      "description": "Bu kitap özel/nadir kart şartlarında kullanılabilir."
+    },
+    {
+      "id": "b10",
+      "libraryId": "lib-kahta",
+      "title": "Gençler İçin Roman",
+      "author": "Anonim",
+      "category": "Roman",
+      "point": 10,
+      "isSpecial": false,
+      "description": "Standart puan kitabı."
+    },
+    {
+      "id": "b11",
+      "libraryId": "lib-gerger",
+      "title": "Okuma Saati Kitabı",
+      "author": "Anonim",
+      "category": "Roman",
+      "point": 10,
+      "isSpecial": false,
+      "description": "Standart puan kitabı."
+    },
+    {
+      "id": "b12",
+      "libraryId": "lib-sincik",
+      "title": "Bilim Çocuk Seçkisi",
+      "author": "Anonim",
+      "category": "Bilim",
+      "point": 15,
+      "isSpecial": false,
+      "description": "Standart puan kitabı."
+    }
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "libraryId": "lib-gerger",
+      "title": "Kral Samos Kartı",
+      "city": "Adıyaman",
+      "district": "Gerger",
+      "rarity": "Legendary",
+      "element": "Krallık",
+      "requiredBooks": 200,
+      "requiredPoints": 1000,
+      "requiredLevel": 8,
+      "requiredSpecialBookIds": [
+        "b4"
+      ],
+      "power": 187,
+      "attack": 96,
+      "defense": 91,
+      "lore": "Kommagene’nin kadim krallık iradesini temsil eder.",
+      "theme": "royal",
+      "icon": "👑",
+      "status": "approved"
+    },
+    {
+      "id": "c2",
+      "libraryId": "lib-gerger",
+      "title": "Kımıl Dağı Kartı",
+      "city": "Adıyaman",
+      "district": "Gerger",
+      "rarity": "Epic",
+      "element": "Dağ",
+      "requiredBooks": 100,
+      "requiredPoints": 500,
+      "requiredLevel": 5,
+      "requiredSpecialBookIds": [
+        "b5"
+      ],
+      "power": 164,
+      "attack": 78,
+      "defense": 86,
+      "lore": "Dağların sessiz koruyucusu; sabır ve direnç gücü verir.",
+      "theme": "mountain",
+      "icon": "⛰️",
+      "status": "approved"
+    },
+    {
+      "id": "c3",
+      "libraryId": "lib-sincik",
+      "title": "Karakuş Tümülüsü Kartı",
+      "city": "Adıyaman",
+      "district": "Sincik",
+      "rarity": "Rare",
+      "element": "Gölge",
+      "requiredBooks": 50,
+      "requiredPoints": 250,
+      "requiredLevel": 3,
+      "requiredSpecialBookIds": [
+        "b7"
+      ],
+      "power": 134,
+      "attack": 63,
+      "defense": 71,
+      "lore": "Taşların altında saklı anıların bekçisi.",
+      "theme": "shadow",
+      "icon": "🪶",
+      "status": "approved"
+    },
+    {
+      "id": "c4",
+      "libraryId": "lib-sincik",
+      "title": "Cendere Köprüsü Kartı",
+      "city": "Adıyaman",
+      "district": "Sincik",
+      "rarity": "Epic",
+      "element": "Koruma",
+      "requiredBooks": 100,
+      "requiredPoints": 500,
+      "requiredLevel": 5,
+      "requiredSpecialBookIds": [
+        "b6"
+      ],
+      "power": 167,
+      "attack": 75,
+      "defense": 92,
+      "lore": "Zamanın üzerinden geçen köprü; dayanıklılık bonusu verir.",
+      "theme": "stone",
+      "icon": "🌉",
+      "status": "approved"
+    },
+    {
+      "id": "c5",
+      "libraryId": "lib-kahta",
+      "title": "Nemrut Dağı Kartı",
+      "city": "Adıyaman",
+      "district": "Kahta",
+      "rarity": "Mythic",
+      "element": "Ateş",
+      "requiredBooks": 300,
+      "requiredPoints": 1600,
+      "requiredLevel": 10,
+      "requiredSpecialBookIds": [
+        "b1"
+      ],
+      "power": 193,
+      "attack": 99,
+      "defense": 94,
+      "lore": "Güneşin doğduğu yerde uyanan efsanevi muhafız.",
+      "theme": "sun",
+      "icon": "☀️",
+      "status": "approved"
+    },
+    {
+      "id": "c6",
+      "libraryId": "lib-kahta",
+      "title": "Arsemia Kartı",
+      "city": "Adıyaman",
+      "district": "Kahta",
+      "rarity": "Legendary",
+      "element": "Bilgelik",
+      "requiredBooks": 200,
+      "requiredPoints": 1000,
+      "requiredLevel": 8,
+      "requiredSpecialBookIds": [
+        "b2"
+      ],
+      "power": 172,
+      "attack": 88,
+      "defense": 84,
+      "lore": "Yazıtların ve gizli geçitlerin bilgeliğini taşır.",
+      "theme": "wisdom",
+      "icon": "📜",
+      "status": "approved"
+    },
+    {
+      "id": "c7",
+      "libraryId": "lib-kahta",
+      "title": "Kahta Kalesi Kartı",
+      "city": "Adıyaman",
+      "district": "Kahta",
+      "rarity": "Epic",
+      "element": "Koruma",
+      "requiredBooks": 150,
+      "requiredPoints": 700,
+      "requiredLevel": 6,
+      "requiredSpecialBookIds": [
+        "b3"
+      ],
+      "power": 170,
+      "attack": 80,
+      "defense": 90,
+      "lore": "Sarp kayalıkların nöbetçisi.",
+      "theme": "castle",
+      "icon": "🏰",
+      "status": "approved"
+    },
+    {
+      "id": "c8",
+      "libraryId": "lib-samsat",
+      "title": "Eski Samsat Kalesi Kartı",
+      "city": "Adıyaman",
+      "district": "Samsat",
+      "rarity": "Epic",
+      "element": "Tarih",
+      "requiredBooks": 150,
+      "requiredPoints": 700,
+      "requiredLevel": 6,
+      "requiredSpecialBookIds": [
+        "b8"
+      ],
+      "power": 169,
+      "attack": 82,
+      "defense": 87,
+      "lore": "Fırat’ın hafızasını koruyan kale ruhu.",
+      "theme": "river",
+      "icon": "🛡️",
+      "status": "approved"
+    },
+    {
+      "id": "c9",
+      "libraryId": "lib-celikhan",
+      "title": "Yüzen Adalar Kartı",
+      "city": "Adıyaman",
+      "district": "Çelikhan",
+      "rarity": "Rare",
+      "element": "Su",
+      "requiredBooks": 50,
+      "requiredPoints": 220,
+      "requiredLevel": 2,
+      "requiredSpecialBookIds": [
+        "b9"
+      ],
+      "power": 137,
+      "attack": 61,
+      "defense": 76,
+      "lore": "Suyun üzerinde sakince hareket eden doğa kartı.",
+      "theme": "water",
+      "icon": "💧",
+      "status": "approved"
+    }
+  ],
+  "cardSuggestions": [],
+  "loans": [
+    {
+      "id": "BHxo-UP6",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-05-21T19:48:28.544Z",
+      "qr": "QR-saoRHV67nX"
+    },
+    {
+      "id": "o3qfw7Lz",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-05-20T19:48:28.545Z",
+      "qr": "QR-NMjxZV84-g"
+    },
+    {
+      "id": "qeA45T5Z",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-05-19T19:48:28.545Z",
+      "qr": "QR-Y-gws9DSMV"
+    },
+    {
+      "id": "kYaXjGNC",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-05-18T19:48:28.545Z",
+      "qr": "QR-NjH6XTCwq9"
+    },
+    {
+      "id": "AS6uNwt4",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-05-17T19:48:28.545Z",
+      "qr": "QR-XvHT3pieHq"
+    },
+    {
+      "id": "V75AB_lA",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-05-16T19:48:28.545Z",
+      "qr": "QR-YuKo7K_1a9"
+    },
+    {
+      "id": "eWhMGYvO",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-05-15T19:48:28.545Z",
+      "qr": "QR-EwDMRKmnKJ"
+    },
+    {
+      "id": "dW8jWZaX",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-05-14T19:48:28.545Z",
+      "qr": "QR-0T3t7BnRQI"
+    },
+    {
+      "id": "i627SvG6",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-05-13T19:48:28.545Z",
+      "qr": "QR-gsk1Kq1oou"
+    },
+    {
+      "id": "mRX8nx9X",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-05-12T19:48:28.545Z",
+      "qr": "QR-mrzpetp0Xe"
+    },
+    {
+      "id": "MnlrJbqJ",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-05-11T19:48:28.545Z",
+      "qr": "QR-Rvct5KotD7"
+    },
+    {
+      "id": "SorC-MQS",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-05-10T19:48:28.545Z",
+      "qr": "QR-QcNkPXtGPB"
+    },
+    {
+      "id": "pGWGFcAE",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-05-09T19:48:28.545Z",
+      "qr": "QR-jNG_RT1JnH"
+    },
+    {
+      "id": "M5NRjgK4",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-05-08T19:48:28.545Z",
+      "qr": "QR-N9S6cVP5nz"
+    },
+    {
+      "id": "f88qcIwv",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-05-07T19:48:28.545Z",
+      "qr": "QR-L9KxQ1ujI_"
+    },
+    {
+      "id": "XlBg8B54",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-05-06T19:48:28.545Z",
+      "qr": "QR-fQXIUE8QcJ"
+    },
+    {
+      "id": "Jt44_94G",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-05-05T19:48:28.545Z",
+      "qr": "QR-iJ04IiC5xs"
+    },
+    {
+      "id": "75N1sFcr",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-05-04T19:48:28.545Z",
+      "qr": "QR-gfMrjnaS4S"
+    },
+    {
+      "id": "G14bvXP0",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-05-03T19:48:28.545Z",
+      "qr": "QR-KQ70PXkRxA"
+    },
+    {
+      "id": "Wvuy3fZU",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-05-02T19:48:28.545Z",
+      "qr": "QR-sDWfWKzkyt"
+    },
+    {
+      "id": "mRgj_WDA",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-05-01T19:48:28.545Z",
+      "qr": "QR-T2GB5o5w34"
+    },
+    {
+      "id": "ySMpsNpJ",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-04-30T19:48:28.545Z",
+      "qr": "QR-kCptbJiJFu"
+    },
+    {
+      "id": "AtnFgfax",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-04-29T19:48:28.545Z",
+      "qr": "QR-KkTxsKBNKm"
+    },
+    {
+      "id": "4RbPkIDu",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-04-28T19:48:28.545Z",
+      "qr": "QR-Q3pQ9WKLhP"
+    },
+    {
+      "id": "kPdK4PEn",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-04-27T19:48:28.545Z",
+      "qr": "QR-3QH26KuX0k"
+    },
+    {
+      "id": "frXTGnUq",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-04-26T19:48:28.545Z",
+      "qr": "QR-rTUdh86WL9"
+    },
+    {
+      "id": "3df2ocOm",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-04-25T19:48:28.545Z",
+      "qr": "QR-uy8dHtDUKm"
+    },
+    {
+      "id": "r3FCdJh6",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-04-24T19:48:28.545Z",
+      "qr": "QR-CX1TalNb1u"
+    },
+    {
+      "id": "1i4gWCHZ",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-04-23T19:48:28.545Z",
+      "qr": "QR-Yf6YRmQEL8"
+    },
+    {
+      "id": "FS1cyjb9",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-04-22T19:48:28.545Z",
+      "qr": "QR-dRDEQWOQ4_"
+    },
+    {
+      "id": "nRwUS5Ck",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-04-21T19:48:28.545Z",
+      "qr": "QR-KA_afB78v_"
+    },
+    {
+      "id": "HFxFozVw",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-04-20T19:48:28.545Z",
+      "qr": "QR-M0ayck03o9"
+    },
+    {
+      "id": "hnUSfQoo",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-04-19T19:48:28.545Z",
+      "qr": "QR-CGkd5JHDcg"
+    },
+    {
+      "id": "vvkKYbBK",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-04-18T19:48:28.545Z",
+      "qr": "QR-BgUeBvnvQF"
+    },
+    {
+      "id": "OdWCwCly",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-04-17T19:48:28.545Z",
+      "qr": "QR-6w42uxOfcM"
+    },
+    {
+      "id": "39zNV74m",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-04-16T19:48:28.545Z",
+      "qr": "QR-DlXcqXD8I2"
+    },
+    {
+      "id": "QpM9nOGH",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-04-15T19:48:28.545Z",
+      "qr": "QR-XlWiQOURiT"
+    },
+    {
+      "id": "YWBCVR64",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-04-14T19:48:28.545Z",
+      "qr": "QR-SAiIlWLBpX"
+    },
+    {
+      "id": "KMX36u92",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-04-13T19:48:28.545Z",
+      "qr": "QR-QRrEqxLzLy"
+    },
+    {
+      "id": "od_sgWl3",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-04-12T19:48:28.545Z",
+      "qr": "QR-zywXRpwaGa"
+    },
+    {
+      "id": "JdS3OQCJ",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-04-11T19:48:28.545Z",
+      "qr": "QR-6ajViiO-4Z"
+    },
+    {
+      "id": "zEtr9aNV",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-04-10T19:48:28.545Z",
+      "qr": "QR-JVuWj6Xg_p"
+    },
+    {
+      "id": "l23WuO-r",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-04-09T19:48:28.545Z",
+      "qr": "QR-HfZvOhi8Kc"
+    },
+    {
+      "id": "LsVuRT_7",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-04-08T19:48:28.545Z",
+      "qr": "QR-cJz42oFh7u"
+    },
+    {
+      "id": "aN06ACL9",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-04-07T19:48:28.545Z",
+      "qr": "QR-64CWgtJhMC"
+    },
+    {
+      "id": "AFwwXeaa",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-04-06T19:48:28.545Z",
+      "qr": "QR-vSYmm68ZSe"
+    },
+    {
+      "id": "hAci9m4w",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-04-05T19:48:28.545Z",
+      "qr": "QR-fT53bGkwnN"
+    },
+    {
+      "id": "yGMSCYuB",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-04-04T19:48:28.545Z",
+      "qr": "QR-PSshy4p5r0"
+    },
+    {
+      "id": "Cf-_34rx",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-04-03T19:48:28.545Z",
+      "qr": "QR-GlVytwlThO"
+    },
+    {
+      "id": "-w5ukKM8",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-04-02T19:48:28.545Z",
+      "qr": "QR-iiJ4cC1f_G"
+    },
+    {
+      "id": "P84Xmk66",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-04-01T19:48:28.545Z",
+      "qr": "QR-eskfPx5vhw"
+    },
+    {
+      "id": "eNeaDdcw",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-03-31T19:48:28.545Z",
+      "qr": "QR-ZLM4XuKE9C"
+    },
+    {
+      "id": "dmIwKW-q",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-03-30T19:48:28.545Z",
+      "qr": "QR-hIxiTbk3F3"
+    },
+    {
+      "id": "cxPhu0X8",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-03-29T19:48:28.545Z",
+      "qr": "QR-16zydHgltF"
+    },
+    {
+      "id": "bK8iPDE5",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-03-28T19:48:28.545Z",
+      "qr": "QR-E242wsXaPN"
+    },
+    {
+      "id": "JkBb8L4F",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-03-27T19:48:28.545Z",
+      "qr": "QR-BTAmv3yo5a"
+    },
+    {
+      "id": "LBHd77ei",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-03-26T19:48:28.545Z",
+      "qr": "QR-ckoEI4orzA"
+    },
+    {
+      "id": "rpTP6jPD",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-03-25T19:48:28.545Z",
+      "qr": "QR-sCXS_9b230"
+    },
+    {
+      "id": "yv4gvAi1",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-03-24T19:48:28.545Z",
+      "qr": "QR-XRRYo_GxfY"
+    },
+    {
+      "id": "_mm29lxV",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-03-23T19:48:28.545Z",
+      "qr": "QR-0gldikNqjg"
+    },
+    {
+      "id": "TVMWNYna",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-03-22T19:48:28.545Z",
+      "qr": "QR-2FLnxQu0LA"
+    },
+    {
+      "id": "TmZ3CBCg",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-03-21T19:48:28.545Z",
+      "qr": "QR-ULOWGAc-4e"
+    },
+    {
+      "id": "3yM4fl0T",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-03-20T19:48:28.545Z",
+      "qr": "QR-zLl5pX2Pu8"
+    },
+    {
+      "id": "NllPsRaR",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-03-19T19:48:28.545Z",
+      "qr": "QR-pvTJO3JusV"
+    },
+    {
+      "id": "JhZNnOnd",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-03-18T19:48:28.546Z",
+      "qr": "QR-6EceFWmet1"
+    },
+    {
+      "id": "BtOQZ4Zq",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-03-17T19:48:28.546Z",
+      "qr": "QR-b1ACYvGade"
+    },
+    {
+      "id": "iPv8P-iq",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-03-16T19:48:28.546Z",
+      "qr": "QR-hawhw1eOrl"
+    },
+    {
+      "id": "2aczy2x5",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-03-15T19:48:28.546Z",
+      "qr": "QR-AWHXXlUKJB"
+    },
+    {
+      "id": "QaWTKZZN",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-03-14T19:48:28.546Z",
+      "qr": "QR-5nlappKyko"
+    },
+    {
+      "id": "totaZ5sj",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-03-13T19:48:28.546Z",
+      "qr": "QR-nO8ZnpniG3"
+    },
+    {
+      "id": "5QOUnhmp",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-03-12T19:48:28.546Z",
+      "qr": "QR-94bjGHSvM9"
+    },
+    {
+      "id": "weth6BwP",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-03-11T19:48:28.546Z",
+      "qr": "QR-rykmXsMzzz"
+    },
+    {
+      "id": "FtD3l8Bi",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-03-10T19:48:28.546Z",
+      "qr": "QR-V4_lsqLlq8"
+    },
+    {
+      "id": "SaRQaYfa",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-03-09T19:48:28.546Z",
+      "qr": "QR-RyRU0D6DKV"
+    },
+    {
+      "id": "kZAjTtR2",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-03-08T19:48:28.546Z",
+      "qr": "QR-Kz91pH62NF"
+    },
+    {
+      "id": "ZHV430EI",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-03-07T19:48:28.546Z",
+      "qr": "QR-2LaStF3Sfs"
+    },
+    {
+      "id": "FLyG3MxN",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-03-06T19:48:28.546Z",
+      "qr": "QR-1RoDyAdWXD"
+    },
+    {
+      "id": "3l7zLCL6",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-03-05T19:48:28.546Z",
+      "qr": "QR-Q3CjUb6Xq3"
+    },
+    {
+      "id": "Awhtu8FP",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-03-04T19:48:28.546Z",
+      "qr": "QR-Jzr3q6-2Ku"
+    },
+    {
+      "id": "tE1bVEbm",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-03-03T19:48:28.546Z",
+      "qr": "QR-vZSYn15i9W"
+    },
+    {
+      "id": "Lwvp1cUG",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-03-02T19:48:28.546Z",
+      "qr": "QR-a1gVhFSStG"
+    },
+    {
+      "id": "uzPOHDJ6",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-03-01T19:48:28.546Z",
+      "qr": "QR-Y8eKuPlnbJ"
+    },
+    {
+      "id": "1pQCU5sY",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-02-28T19:48:28.546Z",
+      "qr": "QR-QZziwxG4FP"
+    },
+    {
+      "id": "h35oyuL7",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-02-27T19:48:28.546Z",
+      "qr": "QR-7pXMfKw-6G"
+    },
+    {
+      "id": "yoEwNquq",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-02-26T19:48:28.546Z",
+      "qr": "QR-fsV5SnirlW"
+    },
+    {
+      "id": "mpPPqnrA",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-02-25T19:48:28.546Z",
+      "qr": "QR-9GtBp_E846"
+    },
+    {
+      "id": "0ESYSWUC",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-02-24T19:48:28.546Z",
+      "qr": "QR-EY81jhN1ky"
+    },
+    {
+      "id": "sHW84uKL",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-02-23T19:48:28.546Z",
+      "qr": "QR-KB_nOh0G7X"
+    },
+    {
+      "id": "uLJpujzv",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-02-22T19:48:28.546Z",
+      "qr": "QR-OEfMkpHvNU"
+    },
+    {
+      "id": "rtaq0LAU",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-02-21T19:48:28.546Z",
+      "qr": "QR-I5BsYZxSlJ"
+    },
+    {
+      "id": "vyM2RJSI",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-02-20T19:48:28.546Z",
+      "qr": "QR-Gjg4Xh6i2y"
+    },
+    {
+      "id": "eYCUCIvY",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-02-19T19:48:28.546Z",
+      "qr": "QR-HAJYzgx-Yk"
+    },
+    {
+      "id": "6bxZxWib",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-02-18T19:48:28.546Z",
+      "qr": "QR-pxw-ke_823"
+    },
+    {
+      "id": "yc7iIQmI",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-02-17T19:48:28.546Z",
+      "qr": "QR-M0I8IP-5wF"
+    },
+    {
+      "id": "5AF3wJUo",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-02-16T19:48:28.546Z",
+      "qr": "QR-Z963ZNXxAy"
+    },
+    {
+      "id": "-o3MDHDK",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-02-15T19:48:28.546Z",
+      "qr": "QR-G_aM-27LUy"
+    },
+    {
+      "id": "-7FchKuZ",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-02-14T19:48:28.546Z",
+      "qr": "QR-J0BfFXz2Eo"
+    },
+    {
+      "id": "kQdA1Kgl",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-02-13T19:48:28.546Z",
+      "qr": "QR-xBBY3-z6_B"
+    },
+    {
+      "id": "ysM2Q6fn",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-02-12T19:48:28.546Z",
+      "qr": "QR-P-OS6KbEjO"
+    },
+    {
+      "id": "EfuJ6f0l",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-02-11T19:48:28.546Z",
+      "qr": "QR-t9mdYMB8b6"
+    },
+    {
+      "id": "zKmln72u",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-02-10T19:48:28.546Z",
+      "qr": "QR-PG6nHDO1QH"
+    },
+    {
+      "id": "YkO22gCK",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-02-09T19:48:28.546Z",
+      "qr": "QR-Q-YbWAyc4Q"
+    },
+    {
+      "id": "dO26b7If",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-02-08T19:48:28.546Z",
+      "qr": "QR-29DzNSx3uw"
+    },
+    {
+      "id": "Vkp0vNqT",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-02-07T19:48:28.546Z",
+      "qr": "QR-N03nYmkyZC"
+    },
+    {
+      "id": "AjJoFYbN",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-02-06T19:48:28.546Z",
+      "qr": "QR-egv7ZD4BdS"
+    },
+    {
+      "id": "UR0rlKLo",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-02-05T19:48:28.546Z",
+      "qr": "QR-4OSCDKhKW9"
+    },
+    {
+      "id": "P8_eBwxS",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-02-04T19:48:28.546Z",
+      "qr": "QR-qs-VFacrQK"
+    },
+    {
+      "id": "k1ScbVZ3",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-02-03T19:48:28.546Z",
+      "qr": "QR-docCsEkwVA"
+    },
+    {
+      "id": "VbmBT4Mk",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-02-02T19:48:28.546Z",
+      "qr": "QR-AlNjaK3SJ6"
+    },
+    {
+      "id": "Zf96TM9i",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-02-01T19:48:28.546Z",
+      "qr": "QR-j5P_mY6ZpL"
+    },
+    {
+      "id": "jnJ7p6AP",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-01-31T19:48:28.546Z",
+      "qr": "QR-VBomhKPbl2"
+    },
+    {
+      "id": "pJFBuUrK",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-01-30T19:48:28.546Z",
+      "qr": "QR-rLcpXrBHiv"
+    },
+    {
+      "id": "wtw-e2jA",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-01-29T19:48:28.546Z",
+      "qr": "QR-nPpEng6oBL"
+    },
+    {
+      "id": "E2iJ-3T_",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-01-28T19:48:28.546Z",
+      "qr": "QR-7M5bBXLibP"
+    },
+    {
+      "id": "wsrMnIFt",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-01-27T19:48:28.546Z",
+      "qr": "QR-fF52To-Iu9"
+    },
+    {
+      "id": "MI6oG-5K",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-01-26T19:48:28.546Z",
+      "qr": "QR-0V7oT1P2Gb"
+    },
+    {
+      "id": "YjR6bo2w",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-01-25T19:48:28.546Z",
+      "qr": "QR-4KiHCSf4_P"
+    },
+    {
+      "id": "EoKv_MnF",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-01-24T19:48:28.546Z",
+      "qr": "QR-MoA0j92E9N"
+    },
+    {
+      "id": "r0u8H02i",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-01-23T19:48:28.546Z",
+      "qr": "QR-zvSABMA534"
+    },
+    {
+      "id": "ri5wbpUQ",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-01-22T19:48:28.546Z",
+      "qr": "QR-tZiWowNOy9"
+    },
+    {
+      "id": "0UhCtFG_",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-01-21T19:48:28.546Z",
+      "qr": "QR-sYWPPaRWur"
+    },
+    {
+      "id": "BeruLTvg",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-01-20T19:48:28.546Z",
+      "qr": "QR-9wQ0BYh0XE"
+    },
+    {
+      "id": "3NeI3S53",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-01-19T19:48:28.546Z",
+      "qr": "QR-KYtTe5-BPy"
+    },
+    {
+      "id": "YhlA-bCZ",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-01-18T19:48:28.546Z",
+      "qr": "QR-a5FO73rNQ1"
+    },
+    {
+      "id": "ffhfI5ZQ",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-01-17T19:48:28.546Z",
+      "qr": "QR-teb6-jyFWB"
+    },
+    {
+      "id": "5TfiFUi6",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-01-16T19:48:28.546Z",
+      "qr": "QR-HflqNGyvJ0"
+    },
+    {
+      "id": "3NLUFZxf",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-01-15T19:48:28.546Z",
+      "qr": "QR-wHwNCk-289"
+    },
+    {
+      "id": "hc9JUcVs",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-01-14T19:48:28.546Z",
+      "qr": "QR-TsV8FLeqdx"
+    },
+    {
+      "id": "PCUW7nvr",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-01-13T19:48:28.546Z",
+      "qr": "QR-IK3FhxN6pC"
+    },
+    {
+      "id": "xW3s5r2R",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-01-12T19:48:28.546Z",
+      "qr": "QR-UnByMB3LJ2"
+    },
+    {
+      "id": "y9ZxhoIm",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-01-11T19:48:28.546Z",
+      "qr": "QR-dM7vy-CbO5"
+    },
+    {
+      "id": "8YaCV9ny",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-01-10T19:48:28.546Z",
+      "qr": "QR-oBKuTmPiVd"
+    },
+    {
+      "id": "xVNNs5Jh",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-01-09T19:48:28.546Z",
+      "qr": "QR-vCYhXIGrdG"
+    },
+    {
+      "id": "rxcIumRs",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2026-01-08T19:48:28.546Z",
+      "qr": "QR-fJF3oXwTno"
+    },
+    {
+      "id": "vc-JGgne",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2026-01-07T19:48:28.546Z",
+      "qr": "QR-jsm36NrWFC"
+    },
+    {
+      "id": "Qdcsq_TX",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2026-01-06T19:48:28.546Z",
+      "qr": "QR-9ATT9qzTZp"
+    },
+    {
+      "id": "VeE1WB8w",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2026-01-05T19:48:28.546Z",
+      "qr": "QR-ugYvHst-DO"
+    },
+    {
+      "id": "Qkl8GM88",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2026-01-04T19:48:28.546Z",
+      "qr": "QR-Py5V5IMNHm"
+    },
+    {
+      "id": "hv0Hi98C",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2026-01-03T19:48:28.546Z",
+      "qr": "QR-3cEPw68HyQ"
+    },
+    {
+      "id": "Y2pMS85v",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-01-02T19:48:28.546Z",
+      "qr": "QR-H6_0dZKqwY"
+    },
+    {
+      "id": "b1joSETX",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-01-01T19:48:28.546Z",
+      "qr": "QR-Y5vWq-yDrS"
+    },
+    {
+      "id": "jjY0GeJ1",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2025-12-31T19:48:28.546Z",
+      "qr": "QR-G18djhlbFw"
+    },
+    {
+      "id": "aq8RpOEP",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2025-12-30T19:48:28.546Z",
+      "qr": "QR-OFTUc4xLiD"
+    },
+    {
+      "id": "krzVDZ2k",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2025-12-29T19:48:28.546Z",
+      "qr": "QR-q8jm1zBVRN"
+    },
+    {
+      "id": "iTYDrdzY",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2025-12-28T19:48:28.546Z",
+      "qr": "QR-9aHGFub2x2"
+    },
+    {
+      "id": "C8tfQC_7",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2025-12-27T19:48:28.546Z",
+      "qr": "QR-ZCZ6klE6GU"
+    },
+    {
+      "id": "O2pjLtPU",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2025-12-26T19:48:28.546Z",
+      "qr": "QR-HJzsc_6QQO"
+    },
+    {
+      "id": "wNLG2-Za",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2025-12-25T19:48:28.546Z",
+      "qr": "QR-v_o5qz0_yh"
+    },
+    {
+      "id": "a1MUdXQF",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2025-12-24T19:48:28.546Z",
+      "qr": "QR-6AtZHiUzOa"
+    },
+    {
+      "id": "uPtsPl6n",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2025-12-23T19:48:28.546Z",
+      "qr": "QR-f3EkRuXk_u"
+    },
+    {
+      "id": "xbYoMPeN",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2025-12-22T19:48:28.546Z",
+      "qr": "QR-dSMUVlYSzb"
+    },
+    {
+      "id": "xIMsvIYA",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2025-12-21T19:48:28.546Z",
+      "qr": "QR-x11-iQzWmZ"
+    },
+    {
+      "id": "rRgL55k5",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2025-12-20T19:48:28.546Z",
+      "qr": "QR-iqDWStql8X"
+    },
+    {
+      "id": "5RFRNspi",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2025-12-19T19:48:28.546Z",
+      "qr": "QR--woeaUA8my"
+    },
+    {
+      "id": "Xh5u9BCH",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2025-12-18T19:48:28.546Z",
+      "qr": "QR-UfxAniUyTY"
+    },
+    {
+      "id": "c7_Knjjs",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2025-12-17T19:48:28.546Z",
+      "qr": "QR-ybW-LzFBjk"
+    },
+    {
+      "id": "tRz1P1TW",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2025-12-16T19:48:28.546Z",
+      "qr": "QR-yH5MMu8hs0"
+    },
+    {
+      "id": "vHPu86l6",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2025-12-15T19:48:28.546Z",
+      "qr": "QR-SOUEqocSq9"
+    },
+    {
+      "id": "TaT3CPHU",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2025-12-14T19:48:28.546Z",
+      "qr": "QR-jT3TlDGe6Y"
+    },
+    {
+      "id": "PGnp5nzf",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2025-12-13T19:48:28.546Z",
+      "qr": "QR-kYuUvfvAso"
+    },
+    {
+      "id": "ihrnQSPF",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2025-12-12T19:48:28.546Z",
+      "qr": "QR-pNjBq0T_s1"
+    },
+    {
+      "id": "eEDu4-UC",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2025-12-11T19:48:28.546Z",
+      "qr": "QR-6ar8GSz3T8"
+    },
+    {
+      "id": "Lt2l5EIn",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2025-12-10T19:48:28.546Z",
+      "qr": "QR-kwRpFVp0-J"
+    },
+    {
+      "id": "BW4Lqdgb",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2025-12-09T19:48:28.546Z",
+      "qr": "QR-ubnzKi6dPN"
+    },
+    {
+      "id": "WjrTqLpo",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2025-12-08T19:48:28.546Z",
+      "qr": "QR-fmICBmVy40"
+    },
+    {
+      "id": "e2S4mziS",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2025-12-07T19:48:28.546Z",
+      "qr": "QR-1rHL3OZR3k"
+    },
+    {
+      "id": "OFAhWEyt",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2025-12-06T19:48:28.546Z",
+      "qr": "QR-XP_-rnpYgs"
+    },
+    {
+      "id": "lSXkUP-5",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2025-12-05T19:48:28.546Z",
+      "qr": "QR-mBWMJJMooZ"
+    },
+    {
+      "id": "ThfWRU9b",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2025-12-04T19:48:28.546Z",
+      "qr": "QR--7tOQdkSyI"
+    },
+    {
+      "id": "o15zgCz0",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2025-12-03T19:48:28.546Z",
+      "qr": "QR-TD0gBSJnlW"
+    },
+    {
+      "id": "IOrWyy_g",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2025-12-02T19:48:28.546Z",
+      "qr": "QR-kqsfs0_yNI"
+    },
+    {
+      "id": "hM4flJF9",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2025-12-01T19:48:28.546Z",
+      "qr": "QR-VPKla1miJr"
+    },
+    {
+      "id": "PDTab9KI",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2025-11-30T19:48:28.546Z",
+      "qr": "QR-kF_JLt1Vml"
+    },
+    {
+      "id": "-WcZmANF",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2025-11-29T19:48:28.546Z",
+      "qr": "QR-4jtOY5_YgV"
+    },
+    {
+      "id": "EXNigT15",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2025-11-28T19:48:28.546Z",
+      "qr": "QR-BwdDAwe8hw"
+    },
+    {
+      "id": "TrOb6oqT",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2025-11-27T19:48:28.546Z",
+      "qr": "QR-5LPXwTdQdb"
+    },
+    {
+      "id": "iAvh0tEN",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2025-11-26T19:48:28.546Z",
+      "qr": "QR-n7vCsyBK8K"
+    },
+    {
+      "id": "kobtwQaS",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2025-11-25T19:48:28.546Z",
+      "qr": "QR-gYpn5En8W_"
+    },
+    {
+      "id": "uzbOWLP3",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2025-11-24T19:48:28.546Z",
+      "qr": "QR-Dhp31a3n4P"
+    },
+    {
+      "id": "3u_GebNF",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2025-11-23T19:48:28.546Z",
+      "qr": "QR-orKUoYbCsi"
+    },
+    {
+      "id": "KZqTZFPt",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2025-11-22T19:48:28.546Z",
+      "qr": "QR-KKnxxZS5Cz"
+    },
+    {
+      "id": "sDPEnFVK",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2025-11-21T19:48:28.546Z",
+      "qr": "QR-CdFAp1rkvz"
+    },
+    {
+      "id": "yayFJeKO",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2025-11-20T19:48:28.546Z",
+      "qr": "QR-FVXtXFPZ_t"
+    },
+    {
+      "id": "DvVjeDo1",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2025-11-19T19:48:28.546Z",
+      "qr": "QR-uN6gCU1L4f"
+    },
+    {
+      "id": "OgL4Ebzt",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2025-11-18T19:48:28.546Z",
+      "qr": "QR-8If9CXhDiY"
+    },
+    {
+      "id": "xk1dpb8y",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2025-11-17T19:48:28.546Z",
+      "qr": "QR-q2uEniQnUe"
+    },
+    {
+      "id": "3sb5RjxQ",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2025-11-16T19:48:28.546Z",
+      "qr": "QR-1_tHiZtklO"
+    },
+    {
+      "id": "p1PU90aB",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2025-11-15T19:48:28.546Z",
+      "qr": "QR-IMaOjynKNL"
+    },
+    {
+      "id": "_H33t1TQ",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2025-11-14T19:48:28.546Z",
+      "qr": "QR-f-L28LgISj"
+    },
+    {
+      "id": "5VuXtJMF",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2025-11-13T19:48:28.546Z",
+      "qr": "QR-KQloctZNEF"
+    },
+    {
+      "id": "ldf4omVz",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2025-11-12T19:48:28.546Z",
+      "qr": "QR-2ZtaE38Uae"
+    },
+    {
+      "id": "YOd73gkF",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2025-11-11T19:48:28.546Z",
+      "qr": "QR-In-5B0kfFd"
+    },
+    {
+      "id": "q1FSETgj",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2025-11-10T19:48:28.546Z",
+      "qr": "QR-0uQVfXs6PN"
+    },
+    {
+      "id": "-YIfy466",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2025-11-09T19:48:28.546Z",
+      "qr": "QR-dGqAwBjdDb"
+    },
+    {
+      "id": "iK5u6CQk",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2025-11-08T19:48:28.546Z",
+      "qr": "QR-DCsHWDaRqV"
+    },
+    {
+      "id": "ljnf4WGM",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2025-11-07T19:48:28.546Z",
+      "qr": "QR-9Ox5NukS1J"
+    },
+    {
+      "id": "tLuC0Oil",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2025-11-06T19:48:28.546Z",
+      "qr": "QR-OYIRD9bpPK"
+    },
+    {
+      "id": "wMjoGwIg",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2025-11-05T19:48:28.546Z",
+      "qr": "QR-pPiE_lY-uL"
+    },
+    {
+      "id": "C4A7ZSYR",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2025-11-04T19:48:28.546Z",
+      "qr": "QR-kjVJ7FSa9p"
+    },
+    {
+      "id": "iiKXeEXE",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2025-11-03T19:48:28.546Z",
+      "qr": "QR-PyFZ8t-7qs"
+    },
+    {
+      "id": "1tETk51N",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2025-11-02T19:48:28.546Z",
+      "qr": "QR-JliosiuFRv"
+    },
+    {
+      "id": "N2UdFVUh",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2025-11-01T19:48:28.546Z",
+      "qr": "QR-7AQZfCiibS"
+    },
+    {
+      "id": "TidMw0_-",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2025-10-31T19:48:28.546Z",
+      "qr": "QR-Ve_D-Rmr0B"
+    },
+    {
+      "id": "IodJXVZr",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2025-10-30T19:48:28.546Z",
+      "qr": "QR-8WDadLlkN2"
+    },
+    {
+      "id": "pKuKPJL3",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2025-10-29T19:48:28.546Z",
+      "qr": "QR-ps-tjcuhwf"
+    },
+    {
+      "id": "MogFLoXz",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b6",
+      "createdAt": "2025-10-28T19:48:28.546Z",
+      "qr": "QR-XS2KoziDOC"
+    },
+    {
+      "id": "q61WLTQK",
+      "userId": "u-zeynep",
+      "libraryId": "lib-sincik",
+      "bookId": "b7",
+      "createdAt": "2025-10-27T19:48:28.546Z",
+      "qr": "QR-8EzWCf1o5L"
+    },
+    {
+      "id": "rvCD6Wgj",
+      "userId": "u-zeynep",
+      "libraryId": "lib-samsat",
+      "bookId": "b8",
+      "createdAt": "2025-10-26T19:48:28.546Z",
+      "qr": "QR-WCdsWX25g2"
+    },
+    {
+      "id": "IM0qUNYn",
+      "userId": "u-zeynep",
+      "libraryId": "lib-celikhan",
+      "bookId": "b9",
+      "createdAt": "2025-10-25T19:48:28.546Z",
+      "qr": "QR-uasESSu6zA"
+    },
+    {
+      "id": "CwNsMjV-",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2025-10-24T19:48:28.546Z",
+      "qr": "QR-wvet8o8pBG"
+    },
+    {
+      "id": "IZjTx91F",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2025-10-23T19:48:28.546Z",
+      "qr": "QR-W4bkgsT9Cz"
+    },
+    {
+      "id": "fHfkZxyE",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2025-10-22T19:48:28.546Z",
+      "qr": "QR-W2kcT_Sbk_"
+    },
+    {
+      "id": "Spct_LtJ",
+      "userId": "u-zeynep",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2025-10-21T19:48:28.546Z",
+      "qr": "QR-1gdO81fo9S"
+    },
+    {
+      "id": "qIZAL6BV",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b4",
+      "createdAt": "2025-10-20T19:48:28.546Z",
+      "qr": "QR-RXo3BBT0JE"
+    },
+    {
+      "id": "rJoni-1E",
+      "userId": "u-zeynep",
+      "libraryId": "lib-gerger",
+      "bookId": "b5",
+      "createdAt": "2025-10-19T19:48:28.546Z",
+      "qr": "QR-C8x_eoYlXP"
+    },
+    {
+      "id": "NhvQloBy",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-05-21T19:48:28.546Z",
+      "qr": "QR-LjbGshzj83"
+    },
+    {
+      "id": "isA0VDV4",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-05-20T19:48:28.546Z",
+      "qr": "QR--pbnDaP5c4"
+    },
+    {
+      "id": "TJBLdaOH",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-05-19T19:48:28.546Z",
+      "qr": "QR-nmO5wSGAbQ"
+    },
+    {
+      "id": "6MdnMYE2",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-05-18T19:48:28.546Z",
+      "qr": "QR-s19fDAPuMK"
+    },
+    {
+      "id": "C_wrFkdl",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-05-17T19:48:28.546Z",
+      "qr": "QR-F_QSmNhS0V"
+    },
+    {
+      "id": "zTFbBCGY",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-05-16T19:48:28.546Z",
+      "qr": "QR-npyiAo5WiT"
+    },
+    {
+      "id": "-OfOeNu7",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-05-15T19:48:28.546Z",
+      "qr": "QR-b60fMfsqw4"
+    },
+    {
+      "id": "OVB-8Ltb",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-05-14T19:48:28.546Z",
+      "qr": "QR-fO91YzxN-A"
+    },
+    {
+      "id": "Da_HrPxG",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-05-13T19:48:28.546Z",
+      "qr": "QR-TB7tEdrZPb"
+    },
+    {
+      "id": "jNUA9q2S",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-05-12T19:48:28.546Z",
+      "qr": "QR-VjjCgd92r4"
+    },
+    {
+      "id": "-W3uGGmR",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-05-11T19:48:28.546Z",
+      "qr": "QR-N73ox4wIoh"
+    },
+    {
+      "id": "k_zoq7qk",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-05-10T19:48:28.546Z",
+      "qr": "QR-MBUYKDFW67"
+    },
+    {
+      "id": "VSLKBSRu",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-05-09T19:48:28.546Z",
+      "qr": "QR-_5NG4TOc1F"
+    },
+    {
+      "id": "-RPP4OIs",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-05-08T19:48:28.546Z",
+      "qr": "QR-Ipqioweb04"
+    },
+    {
+      "id": "sL10UIfy",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-05-07T19:48:28.546Z",
+      "qr": "QR-aJWKlUD5iy"
+    },
+    {
+      "id": "RgCkdUh-",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-05-06T19:48:28.546Z",
+      "qr": "QR-kevJfdfslc"
+    },
+    {
+      "id": "JIHtJ2fw",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-05-05T19:48:28.546Z",
+      "qr": "QR-H1IVoitP7s"
+    },
+    {
+      "id": "6P9lK-yQ",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-05-04T19:48:28.546Z",
+      "qr": "QR-nJN0BcK9D7"
+    },
+    {
+      "id": "H4IjCAmG",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-05-03T19:48:28.546Z",
+      "qr": "QR-Z94f3M6Th3"
+    },
+    {
+      "id": "2FaLb_-a",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-05-02T19:48:28.546Z",
+      "qr": "QR--u34nOHScg"
+    },
+    {
+      "id": "Jo1Lbf57",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-05-01T19:48:28.546Z",
+      "qr": "QR-7uNE1w1ZyR"
+    },
+    {
+      "id": "hyA7LUel",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-04-30T19:48:28.546Z",
+      "qr": "QR-2tYCtK6JJu"
+    },
+    {
+      "id": "_qu2IOPu",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-04-29T19:48:28.546Z",
+      "qr": "QR-2r8QFWvt4g"
+    },
+    {
+      "id": "_RPZz9kE",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-04-28T19:48:28.546Z",
+      "qr": "QR-LScjg-6jHL"
+    },
+    {
+      "id": "ri3blGqI",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-04-27T19:48:28.546Z",
+      "qr": "QR-SnfahdrZAA"
+    },
+    {
+      "id": "FlkEyjSI",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-04-26T19:48:28.546Z",
+      "qr": "QR-HYxaihHD6W"
+    },
+    {
+      "id": "4IX774VQ",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-04-25T19:48:28.546Z",
+      "qr": "QR-SC8wroKz_m"
+    },
+    {
+      "id": "CwndLFR-",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-04-24T19:48:28.546Z",
+      "qr": "QR-pepr8GDulB"
+    },
+    {
+      "id": "yzco7m8n",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-04-23T19:48:28.546Z",
+      "qr": "QR-R_PUJG5m2R"
+    },
+    {
+      "id": "gXWUrC_V",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-04-22T19:48:28.546Z",
+      "qr": "QR-3DCakVpXf1"
+    },
+    {
+      "id": "ULrPK2vO",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-04-21T19:48:28.546Z",
+      "qr": "QR-OXekk2x5m1"
+    },
+    {
+      "id": "wt6MDqCN",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-04-20T19:48:28.546Z",
+      "qr": "QR-zv-svafsTr"
+    },
+    {
+      "id": "KB_NwWEL",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-04-19T19:48:28.546Z",
+      "qr": "QR-YNINSvUxWo"
+    },
+    {
+      "id": "JnAaYHDy",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-04-18T19:48:28.546Z",
+      "qr": "QR-GCCM4A_J03"
+    },
+    {
+      "id": "tdY4K0BM",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-04-17T19:48:28.546Z",
+      "qr": "QR-PdiAJfhYGY"
+    },
+    {
+      "id": "ru09U2LX",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-04-16T19:48:28.546Z",
+      "qr": "QR-qlxOu_0Asm"
+    },
+    {
+      "id": "ifjmuyhA",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-04-15T19:48:28.546Z",
+      "qr": "QR-4TcHLHofSx"
+    },
+    {
+      "id": "ZggbbHB5",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-04-14T19:48:28.546Z",
+      "qr": "QR-ZAVDWi9jQ4"
+    },
+    {
+      "id": "GknX6PeZ",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-04-13T19:48:28.546Z",
+      "qr": "QR-CZllem-PrA"
+    },
+    {
+      "id": "iQXhYfdI",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-04-12T19:48:28.546Z",
+      "qr": "QR-ougEkKSacI"
+    },
+    {
+      "id": "B5qUBea1",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-04-11T19:48:28.546Z",
+      "qr": "QR-ffbX9TlSKw"
+    },
+    {
+      "id": "6WbE7jgl",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-04-10T19:48:28.546Z",
+      "qr": "QR-xVLYuJc1td"
+    },
+    {
+      "id": "3ey6hAN0",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-04-09T19:48:28.546Z",
+      "qr": "QR-jrIzcVgara"
+    },
+    {
+      "id": "fqRFHx_T",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-04-08T19:48:28.546Z",
+      "qr": "QR-8jpkemuwYV"
+    },
+    {
+      "id": "r0xKyfaL",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-04-07T19:48:28.546Z",
+      "qr": "QR-r0chFjTbFw"
+    },
+    {
+      "id": "rLQD81GO",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-04-06T19:48:28.546Z",
+      "qr": "QR-WrhzzvB68O"
+    },
+    {
+      "id": "ICOvbR-B",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-04-05T19:48:28.546Z",
+      "qr": "QR-AgLBTy4ryW"
+    },
+    {
+      "id": "1OmuFNiZ",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-04-04T19:48:28.546Z",
+      "qr": "QR-1G9I1SVGNc"
+    },
+    {
+      "id": "shOeQP0J",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-04-03T19:48:28.546Z",
+      "qr": "QR-BqsgyfOL1Z"
+    },
+    {
+      "id": "botFaHYs",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-04-02T19:48:28.546Z",
+      "qr": "QR--vqPOxakt7"
+    },
+    {
+      "id": "z1nz2n6J",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-04-01T19:48:28.546Z",
+      "qr": "QR-l-gJ-DKFPr"
+    },
+    {
+      "id": "qZ9gMscH",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-03-31T19:48:28.546Z",
+      "qr": "QR-3IHqMC_vca"
+    },
+    {
+      "id": "7zlfeJop",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-03-30T19:48:28.546Z",
+      "qr": "QR-3mg0pzIvk3"
+    },
+    {
+      "id": "ttjDS7v3",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-03-29T19:48:28.546Z",
+      "qr": "QR-1ohGxClV7X"
+    },
+    {
+      "id": "nOMXBAoM",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-03-28T19:48:28.546Z",
+      "qr": "QR-QraFLmZdSm"
+    },
+    {
+      "id": "mZSWhFYA",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-03-27T19:48:28.546Z",
+      "qr": "QR-1AEyXR_CU_"
+    },
+    {
+      "id": "fFyboJYD",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-03-26T19:48:28.546Z",
+      "qr": "QR-dkeYOM2sAC"
+    },
+    {
+      "id": "3B0bNRUf",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-03-25T19:48:28.546Z",
+      "qr": "QR-YfMxU52J9_"
+    },
+    {
+      "id": "8Oui43r1",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-03-24T19:48:28.546Z",
+      "qr": "QR-myBeyFm2Dp"
+    },
+    {
+      "id": "cuBT4MXw",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-03-23T19:48:28.546Z",
+      "qr": "QR-d_LcL7hO0h"
+    },
+    {
+      "id": "BnE_rTWP",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-03-22T19:48:28.546Z",
+      "qr": "QR-Aj46__YW_0"
+    },
+    {
+      "id": "VSaBVtKQ",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-03-21T19:48:28.546Z",
+      "qr": "QR-pWM6JCgoGm"
+    },
+    {
+      "id": "WzbjSDg0",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-03-20T19:48:28.546Z",
+      "qr": "QR-5Q7EunEJGU"
+    },
+    {
+      "id": "FhbA9cRa",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-03-19T19:48:28.546Z",
+      "qr": "QR-zt7reZaMjc"
+    },
+    {
+      "id": "pLe7Vqx-",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-03-18T19:48:28.546Z",
+      "qr": "QR-zCRe0MUQ3-"
+    },
+    {
+      "id": "QvVMM_QW",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-03-17T19:48:28.546Z",
+      "qr": "QR-gOwcebTDrW"
+    },
+    {
+      "id": "BfjN1mS0",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-03-16T19:48:28.546Z",
+      "qr": "QR-FP9RUEVQIk"
+    },
+    {
+      "id": "uqqBiWO3",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-03-15T19:48:28.546Z",
+      "qr": "QR-OOcfWjKwB_"
+    },
+    {
+      "id": "9GKS8lCy",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-03-14T19:48:28.546Z",
+      "qr": "QR-Wr5V8qs28o"
+    },
+    {
+      "id": "a3w-RxTo",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-03-13T19:48:28.546Z",
+      "qr": "QR-P93f7uMdtY"
+    },
+    {
+      "id": "XsdyWEE9",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-03-12T19:48:28.546Z",
+      "qr": "QR-8Bk6_pS4IK"
+    },
+    {
+      "id": "i2XdDw0d",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-03-11T19:48:28.546Z",
+      "qr": "QR-w0CkEq20fT"
+    },
+    {
+      "id": "aFE1pI1Z",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-03-10T19:48:28.546Z",
+      "qr": "QR-93FVn-rUl5"
+    },
+    {
+      "id": "7Ep1641h",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-03-09T19:48:28.546Z",
+      "qr": "QR-tM4_ynn1vk"
+    },
+    {
+      "id": "096TZU3J",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-03-08T19:48:28.546Z",
+      "qr": "QR-dynHbcZtPk"
+    },
+    {
+      "id": "QA63xBwL",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-03-07T19:48:28.546Z",
+      "qr": "QR-Lq7eWZBcJG"
+    },
+    {
+      "id": "DHsFrUNK",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-03-06T19:48:28.546Z",
+      "qr": "QR-cAtru6Q---"
+    },
+    {
+      "id": "9Q3nyNuS",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-03-05T19:48:28.546Z",
+      "qr": "QR-Z7J8LthCUA"
+    },
+    {
+      "id": "61x_CUiJ",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-03-04T19:48:28.546Z",
+      "qr": "QR-HgiZ2Tl-87"
+    },
+    {
+      "id": "jJyD5fa7",
+      "userId": "u-mehmet",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-03-03T19:48:28.546Z",
+      "qr": "QR-Abwjoc5lg_"
+    },
+    {
+      "id": "kcB9QV10",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b1",
+      "createdAt": "2026-03-02T19:48:28.546Z",
+      "qr": "QR-z7o25_Y3wt"
+    },
+    {
+      "id": "9tKhlgXk",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b2",
+      "createdAt": "2026-03-01T19:48:28.546Z",
+      "qr": "QR-6qCyX3T4g_"
+    },
+    {
+      "id": "P0DAKLAG",
+      "userId": "u-mehmet",
+      "libraryId": "lib-kahta",
+      "bookId": "b3",
+      "createdAt": "2026-02-28T19:48:28.546Z",
+      "qr": "QR-nOedru0sVm"
+    },
+    {
+      "id": "WeMwi-bM",
+      "userId": "u-ali",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-05-21T19:48:28.546Z",
+      "qr": "QR--3Vbi40ZvM"
+    },
+    {
+      "id": "8jsQwJvZ",
+      "userId": "u-ali",
+      "libraryId": "lib-gerger",
+      "bookId": "b11",
+      "createdAt": "2026-05-20T19:48:28.546Z",
+      "qr": "QR-sPgVEFKwx2"
+    },
+    {
+      "id": "wm18LEWZ",
+      "userId": "u-ali",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-05-19T19:48:28.546Z",
+      "qr": "QR-JsTcCR2jSS"
+    },
+    {
+      "id": "gDAQx0Q3",
+      "userId": "u-ali",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-05-18T19:48:28.546Z",
+      "qr": "QR-oPakakZSBi"
+    },
+    {
+      "id": "M_Z4cKxe",
+      "userId": "u-ali",
+      "libraryId": "lib-gerger",
+      "bookId": "b11",
+      "createdAt": "2026-05-17T19:48:28.546Z",
+      "qr": "QR-CBWabwh_MF"
+    },
+    {
+      "id": "6xFrYMXA",
+      "userId": "u-ali",
+      "libraryId": "lib-sincik",
+      "bookId": "b12",
+      "createdAt": "2026-05-16T19:48:28.546Z",
+      "qr": "QR-IO5zMwbaTh"
+    },
+    {
+      "id": "nMVS9d9O",
+      "userId": "u-ali",
+      "libraryId": "lib-kahta",
+      "bookId": "b10",
+      "createdAt": "2026-05-15T19:48:28.546Z",
+      "qr": "QR-w8HA9C5nLC"
+    },
+    {
+      "id": "ds_g4ThZ",
+      "userId": "u-ali",
+      "libraryId": "lib-gerger",
+      "bookId": "b11",
+      "createdAt": "2026-05-14T19:48:28.546Z",
+      "qr": "QR-k_voRftlBR"
+    }
+  ],
+  "collections": [
+    {
+      "id": "rosvBDd7",
+      "userId": "u-zeynep",
+      "cardId": "c1",
+      "createdAt": "2026-05-21T19:48:28.548Z"
+    },
+    {
+      "id": "N88VN3hf",
+      "userId": "u-zeynep",
+      "cardId": "c2",
+      "createdAt": "2026-05-21T19:48:28.549Z"
+    },
+    {
+      "id": "gE8LUjOo",
+      "userId": "u-zeynep",
+      "cardId": "c3",
+      "createdAt": "2026-05-21T19:48:28.549Z"
+    },
+    {
+      "id": "mUFe5nq3",
+      "userId": "u-zeynep",
+      "cardId": "c4",
+      "createdAt": "2026-05-21T19:48:28.549Z"
+    },
+    {
+      "id": "tpLAGZn8",
+      "userId": "u-zeynep",
+      "cardId": "c6",
+      "createdAt": "2026-05-21T19:48:28.550Z"
+    },
+    {
+      "id": "49SznQR-",
+      "userId": "u-zeynep",
+      "cardId": "c7",
+      "createdAt": "2026-05-21T19:48:28.550Z"
+    },
+    {
+      "id": "4Me5xzzj",
+      "userId": "u-zeynep",
+      "cardId": "c8",
+      "createdAt": "2026-05-21T19:48:28.550Z"
+    },
+    {
+      "id": "uwmEyKF9",
+      "userId": "u-zeynep",
+      "cardId": "c9",
+      "createdAt": "2026-05-21T19:48:28.550Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "DwpM6DCu",
+      "userId": "u-zeynep",
+      "text": "Kral Samos Kartı kartı açıldı!",
+      "createdAt": "2026-05-21T19:48:28.548Z"
+    },
+    {
+      "id": "aZxEGzgF",
+      "userId": "u-zeynep",
+      "text": "Kımıl Dağı Kartı kartı açıldı!",
+      "createdAt": "2026-05-21T19:48:28.549Z"
+    },
+    {
+      "id": "DUxjhd4u",
+      "userId": "u-zeynep",
+      "text": "Karakuş Tümülüsü Kartı kartı açıldı!",
+      "createdAt": "2026-05-21T19:48:28.549Z"
+    },
+    {
+      "id": "jNfAAxK9",
+      "userId": "u-zeynep",
+      "text": "Cendere Köprüsü Kartı kartı açıldı!",
+      "createdAt": "2026-05-21T19:48:28.549Z"
+    },
+    {
+      "id": "15to8o7T",
+      "userId": "u-zeynep",
+      "text": "Arsemia Kartı kartı açıldı!",
+      "createdAt": "2026-05-21T19:48:28.550Z"
+    },
+    {
+      "id": "LpFPQ78h",
+      "userId": "u-zeynep",
+      "text": "Kahta Kalesi Kartı kartı açıldı!",
+      "createdAt": "2026-05-21T19:48:28.550Z"
+    },
+    {
+      "id": "KBZU385d",
+      "userId": "u-zeynep",
+      "text": "Eski Samsat Kalesi Kartı kartı açıldı!",
+      "createdAt": "2026-05-21T19:48:28.550Z"
+    },
+    {
+      "id": "pUxVlDrS",
+      "userId": "u-zeynep",
+      "text": "Yüzen Adalar Kartı kartı açıldı!",
+      "createdAt": "2026-05-21T19:48:28.550Z"
+    }
+  ],
+  "trades": [],
+  "visits": [],
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "Haftalık 3 kitap ödünç al",
+      "reward": "50 puan + rozet"
+    },
+    {
+      "id": "t2",
+      "title": "Bir özel kültür kitabı oku",
+      "reward": "Nadir kart şartı"
+    }
+  ]
+}

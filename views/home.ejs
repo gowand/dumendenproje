@@ -1,0 +1,6 @@
+<%- include('partials/header') %>
+<section class="hero"><div><p class="badge">Türkiye pilot demo · Adıyaman</p><h1>Kütüphaneler artık kart evrenine dönüşüyor.</h1><p>Üyeler kitap ödünç aldıkça puan ve seviye kazanır; kütüphanelerin belirlediği kültürel miras kartlarını açar.</p><div class="actions"><a class="btn" href="/login">Demo Girişi</a><a class="btn ghost" href="/presentation">IFLA 100. Yıl Sunum Modu</a></div></div><div class="hero-card">⚜️<br><strong>Library Legends</strong><span>Kart sırtı ortak, ön yüzler efsanevi.</span></div></section>
+<section class="grid stats"><div><b><%= db.libraries.length %></b><span>Kütüphane</span></div><div><b><%= db.cards.length %></b><span>Onaylı Kart</span></div><div><b><%= db.loans.length %></b><span>Ödünç İşlemi</span></div><div><b><%= db.users.filter(u=>u.role==='USER').length %></b><span>Üye</span></div></section>
+<h2>Adıyaman Kütüphaneleri</h2><section class="library-grid"><% db.libraries.forEach(lib=>{ %><a class="library-tile" href="/library/<%= lib.slug %>"><span><%= lib.district %></span><h3><%= lib.name %></h3><p><%= lib.banner %></p></a><% }) %></section>
+<h2>Vitrin Kartları</h2><section class="cards"><% db.cards.slice(0,6).forEach(card=>{ %><%- include('partials/card',{card,user:null,db}) %><% }) %></section>
+<%- include('partials/footer') %>

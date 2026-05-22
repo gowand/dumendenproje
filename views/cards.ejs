@@ -1,0 +1,1 @@
+<%- include('partials/header') %><h1>Tüm Kartlar</h1><p class="muted">Tüm kartların sırtı aynı, ön yüz tasarımları ve şartları farklıdır.</p><section class="cards"><% db.cards.forEach(card=>{ %><%- include('partials/card',{card,user:null,db}) %><% }) %></section><%- include('partials/footer') %>

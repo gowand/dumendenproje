@@ -1,0 +1,6 @@
+<%- include('partials/header') %><section class="hero-lite"><h1>Otomasyon Entegrasyon Taslağı</h1><p>Gerçek kütüphane otomasyonundan gelen ödünç bilgileri burada kart/puan sistemine çevrilir.</p></section><section class="panel"><h2>Entegrasyon Mantığı</h2><ol><li>Kütüphane otomasyon sistemi ödünç kaydı oluşturur.</li><li>Bu uygulama API veya CSV içe aktarma ile kaydı alır.</li><li>Kitap kütüphane puan tablosu ile eşleşir.</li><li>Kullanıcı puan, seviye ve kart şartları tekrar hesaplanır.</li><li>Açılan kart kullanıcı albümüne eklenir.</li></ol></section><section class="panel"><h2>Örnek API Taslağı</h2><pre>{
+  "tc": "123******01",
+  "librarySlug": "kahta",
+  "bookTitle": "Nemrut ve Kommagene Tarihi",
+  "loanDate": "2026-05-21"
+}</pre></section><%- include('partials/footer') %>
